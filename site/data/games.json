@@ -1421,5 +1421,126 @@
    "Party"
   ],
   "notes": "Draft a team of racers with game-breaking powers, then roll dice to race them over four rounds. Chaotic and quick to learn."
+ },
+ {
+  "id": "the-chameleon",
+  "name": "The Chameleon",
+  "kind": "standalone",
+  "parent": null,
+  "publisher": "Big Potato Games",
+  "players": [
+   3,
+   8
+  ],
+  "time": [
+   15,
+   15
+  ],
+  "age": 14,
+  "weight": 1.1,
+  "style": "Party",
+  "tags": [
+   "Social deduction",
+   "Bluffing",
+   "Party"
+  ],
+  "notes": "Everyone knows the secret word except the Chameleon, who has to bluff with a one-word clue. Find the faker before they blend in.",
+  "bgg": 227072
+ },
+ {
+  "id": "herd-mentality",
+  "name": "Herd Mentality",
+  "kind": "standalone",
+  "parent": null,
+  "publisher": "Big Potato Games",
+  "players": [
+   4,
+   20
+  ],
+  "time": [
+   20,
+   30
+  ],
+  "age": 10,
+  "weight": 1.0,
+  "style": "Party",
+  "tags": [
+   "Party",
+   "Voting"
+  ],
+  "notes": "Write down the answer you think most people will give, and win cows for matching the herd. Works well with a big group.",
+  "bgg": 311322
+ },
+ {
+  "id": "spy-alley",
+  "name": "Spy Alley",
+  "kind": "standalone",
+  "parent": null,
+  "publisher": "Spy Alley Partners",
+  "players": [
+   2,
+   6
+  ],
+  "time": [
+   45,
+   45
+  ],
+  "age": 8,
+  "weight": 1.5,
+  "style": "Competitive",
+  "tags": [
+   "Deduction",
+   "Bluffing",
+   "Set collection"
+  ],
+  "notes": "Collect your secret country's spy gear and reach your embassy before anyone works out who you are. A wrong accusation knocks you out.",
+  "bgg": 1986
+ },
+ {
+  "id": "wavelength",
+  "name": "Wavelength",
+  "kind": "standalone",
+  "parent": null,
+  "publisher": "CMYK",
+  "players": [
+   2,
+   12
+  ],
+  "time": [
+   30,
+   45
+  ],
+  "age": 14,
+  "weight": 1.1,
+  "style": "Teams",
+  "tags": [
+   "Party",
+   "Guessing"
+  ],
+  "notes": "Give a clue that points your team to a hidden spot on a scale between two opposites. Works well with a big group.",
+  "bgg": 262543
+ },
+ {
+  "id": "mahjong-go",
+  "name": "Mahjong Go! Card Game",
+  "kind": "standalone",
+  "parent": null,
+  "publisher": "Gouda Games",
+  "players": [
+   4,
+   4
+  ],
+  "time": [
+   60,
+   90
+  ],
+  "age": 14,
+  "weight": 2.0,
+  "style": "Competitive",
+  "tags": [
+   "Card game",
+   "Set collection"
+  ],
+  "notes": "American-style Mahjong played with cards instead of tiles, over four Wind rounds. Needs exactly four players."
  }
 ]
